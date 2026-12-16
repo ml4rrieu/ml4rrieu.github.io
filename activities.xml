@@ -18,6 +18,15 @@ activities
 <activities>
 
     <item>
+        <date>2026 11</date>
+        <action>output</action>
+        <type>conference</type>
+        <titre>Open Infrastructure Funding as Open Research Information: TSOSI's First Year in Practice</titre>
+        <structure>Barcelona Declaration, Berlin, Germany</structure>
+        <lien url="https://doi.org/10.5281/zenodo.24590174"></lien>
+    </item>
+	
+	<item>
         <date>2026 10</date>
         <action>output</action>
         <type>conference</type>
@@ -30,6 +39,7 @@ activities
         <date>2026 09</date>
         <action>output</action>
         <titre>UGA données et méthodes en SHS</titre>
+		<type>conference</type>
         <nom>Organisation et modération</nom>
         <structure>Université Grenoble Alpes</structure>
         <lien url="https://uga-shs-2026.sciencesconf.org/"></lien>
