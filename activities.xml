@@ -18,6 +18,15 @@ activities
 <activities>
 
     <item>
+        <date>2026 12</date>
+        <action>output</action>
+        <type>software</type>
+        <titre>site web hommage pour Michel Halbwachs</titre>
+        <lien url="https://michel-halbwachs.com"></lien>
+    </item>
+    
+
+    <item>
         <date>2026 11</date>
         <action>output</action>
         <type>conference</type>
@@ -45,12 +54,24 @@ activities
         <lien url="https://uga-shs-2026.sciencesconf.org/"></lien>
     </item>
 
+    <item>
+        <date>2026 09</date>
+        <action>input</action>
+        <type>conference participation</type>
+        <titre>Rencontres du Réseau science ouverte des agences de financement françaises</titre>
+        <structure>UNESCO, ANR, ADEME</structure>
+        <lien url="https://uga-shs-2026.sciencesconf.org/"></lien>
+    </item>
+
+
+Rencontres du Réseau science ouverte des agences de financement françaises
+
 
     <item>
         <date>2026 09</date>
         <action>output</action>
         <titre>La politique de science ouverte de la Chine</titre>
-        <type>Rapport</type>
+        <type>research report</type>
         <structure>Comité pour la science ouverte</structure>
         <lien url="https://hal.science/hal-05737117"></lien>
     </item>
@@ -68,7 +89,7 @@ activities
     <item>
         <date>2026 05</date>
         <action>input</action>
-        <type>formation</type>
+        <type>training participation</type>
         <nom>Créer, modifier, utiliser des logiciels dans la recherche : enjeux juridiques</nom>
         <structure>URFIST Rennes</structure>
         <personnes>Thibaud GUILLEBON</personnes>
@@ -99,7 +120,7 @@ activities
     <item>
         <date>2026 03</date>
         <action>input</action>
-        <type>formation</type>
+        <type>training participation</type>
         <nom>RGPD et Cybersécurité : les fondamentaux</nom>
         <structure>Université Grenoble Alpes</structure>
     </item>
@@ -108,7 +129,7 @@ activities
         <date>2026 02</date>
         <action>output</action>
         <titre>L'open Source à l'UGA. Exemples de logiciel de recherche</titre>
-        <type>conference</type>
+        <type>conference contribution</type>
         <nom>Alpes Open Source Software</nom>
         <structure>OW2, Linphone, Echirolles</structure>
         <lien url = "https://alposs.fr/"> </lien>
@@ -119,6 +140,7 @@ activities
         <date>2025 11</date>
         <action>output</action>
         <titre>TSOSI: Making Funding for Open Science Infrastructure the Norm</titre>
+        <type>blog post</type>
         <nom>ZBW MediaTalk</nom>
         <structure>ZBW – Leibniz Information Centre for Economics</structure>
         <lien url="https://www.zbw-mediatalk.eu/2025/11/tsosi-making-funding-for-open-science-infrastructure-the-norm/"></lien>
@@ -128,6 +150,7 @@ activities
     <item>
         <date>2025 11</date>
         <action>output</action>
+        <type>conference organisation</type>
         <titre>Open Science Days UGA</titre>
         <nom>Organisation et modération</nom>
         <structure>Université Grenoble Alpes</structure>
@@ -138,7 +161,7 @@ activities
         <date>2025 11</date>
         <action>output</action>
         <titre>Retour d'expérience sur la mise en place d'un pool d'ingénieurs dédié aux données de recherche en SHS</titre>
-        <type>conference</type>
+        <type>conference contribution</type>
         <nom>Valoriser les données de recherche en humanités numériques, enjeux, pratiques, perspectives</nom>
         <structure>CNRS, Université de Lille </structure>
         <lien url="https://dhnord2025.sciencesconf.org/"></lien>
@@ -148,7 +171,7 @@ activities
         <date>2025 11</date>
         <action>output</action>
         <titre>Open Science at the GRICAD research unit</titre>
-        <type>conference</type>
+        <type>conference contribution</type>
         <nom>GRICAD User Days</nom>
         <structure>Université Grenoble Alpes, CNRS, INRIA</structure>
         <lien url="https://jug-2025.sciencesconf.org/"></lien>
@@ -158,8 +181,8 @@ activities
     <item>
         <date>2025 11</date>
         <action>input</action>
+        <type>conference participation</type>
         <titre>EOSC Symposium 2025</titre>
-        <type>conference</type>
         <structure>EOSC, Bruxelles, Belgium</structure>
         <lien url="https://eosc.eu/eosc-symposium-2025/"/>
     </item>
@@ -168,8 +191,8 @@ activities
     <item>
         <date>2025 10</date>
         <action>output</action>
+        <type>webinar</type>
         <titre>TSOSI: how open data can contribute to the sustainability of open infrastructures</titre>
-        <type>Working group seminar</type>
         <structure>Barcelona Declaration on Open Research Information</structure>
         <lien url="https://doi.org/10.5281/zenodo.18188254" />
     </item>
@@ -177,7 +200,7 @@ activities
     <item>
         <date>2025 10</date>
         <action>input</action>
-        <type>formation</type>
+        <type>training participation</type>
         <nom>Manager une équipe, Développer la motivation de ses collaborateurs</nom>
         <structure>CNRS, VALEA-RH</structure>
     </item>
@@ -185,8 +208,8 @@ activities
     <item>
         <date>2025 10</date>
         <action>output</action>
-        <titre>TSOSI: Transparency to sustain open science infrastructure</titre>
-        <type>conference</type>
+        <type>conference contribution</type>
+        <titre>Introducing TSOSI: Transparency to sustain open science infrastructure</titre>
         <nom>30 years of service to the mathematical community</nom>
         <structure>CNRS, UGA</structure>
         <lien url="https://indico.math.cnrs.fr/event/14572/timetable/"/>
@@ -195,6 +218,7 @@ activities
     <item>
         <date>2025 10</date>
         <action>output</action>
+        <type>conference organisation</type>
         <titre>Journée d'étude GATES DATA SHS</titre>
         <nom>Intervention et modération</nom>
         <structure>GRICAD, Université Grenoble Alpes</structure>
@@ -205,8 +229,8 @@ activities
     <item>
         <date>2025 09</date>
         <action>input</action>
+        <type>conference participation</type>
         <titre>Open Source Programm Office</titre>
-        <type>conference</type>
         <nom>Inauguration of the Open Source Programme Office of UGA</nom>
         <structure>Université Grenoble Alpes</structure>
         <lien url="https://ospo-uga.sciencesconf.org"/>
@@ -215,8 +239,8 @@ activities
     <item>
         <date>2025 09</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Transparency to sustain open science infrastructure</titre>
-        <type>conference</type>
         <nom>Open Science FAIR : Fusing Forces – Accelerating Open Science through Collaboration.</nom>
         <structure>CERN, Switzerland</structure>
     </item>
@@ -224,7 +248,8 @@ activities
 
     <item>
         <date>2025 09</date>
-        <action>output</action>
+        <action>input</action>
+        <type>seminar</type>
         <titre>National Open Science Strategy Seminar</titre>
         <structure>Comité pour la Science Ouverte</structure>
     </item>
@@ -232,6 +257,7 @@ activities
     <item>
         <date>2025 09</date>
         <action>output</action>
+        <type>journal article</type>
         <titre>How a New Data Platform Sheds Light on Open Science Funding</titre>
         <nom>Katina</nom>
         <structure>Annual Reviews</structure>
@@ -242,8 +268,8 @@ activities
     <item>
         <date>2025 08</date>
         <action>output</action>
+        <type>blog post</type>
         <titre>OpenAlex vs. Web of Science : qui sert le mieux l’UGA ?</titre>
-        <type>blogpost</type>
         <structure>Université Grenoble Alpes</structure>
         <lien url="https://hal.science/hal-05265779v1"></lien>
     </item>
@@ -251,8 +277,8 @@ activities
     <item>
         <date>2025 07</date>
         <action>output</action>
+        <type>conference poster</type>
         <titre>Transparency to sustain open science infrastructure</titre>
-        <type>conference</type>
         <nom>LIBER 2025 : Engage, collaborate, innovate: libraries working to address global challenges.</nom>
         <structure>Lausanne University, Switzerland</structure>
         <lien url="https://doi.org/10.5281/zenodo.15911986"/>
@@ -262,6 +288,7 @@ activities
     <item>
         <date>2025 06</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Transparency to sustain open science infrastructure</titre>
         <nom>Inaugural webinar</nom>
         <lien url="https://doi.org/10.5281/zenodo.15674779"/>
@@ -270,6 +297,7 @@ activities
     <item>
         <date>2025 06</date>
         <action>input</action>
+        <type>conference participation</type>
         <titre>Skills4EOSC, Building Capacity for Open Science</titre>
         <structure>Campus Condorcet, Paris</structure>
         <lien url="https://www.skills4eosc.eu/participate/events/building-capacity-for-open-science" />
@@ -278,6 +306,7 @@ activities
     <item>
         <date>2025 05</date>
         <action>output</action>
+        <type>conference organisation</type>
         <titre>JE GATES DATA SHS</titre>
         <nom>Organisation et modération</nom>
         <structure>GRICAD, Université Grenoble Alpes</structure>
@@ -287,20 +316,11 @@ activities
     <item>
         <date>2025 04</date>
         <action>output</action>
+        <type>webinar</type>
         <titre>Transparency to sustain open science infrastructure</titre>
         <nom>SCOSS Webinar</nom>
         <lien url="https://doi.org/10.5281/zenodo.15390561" />
     </item>
-
-    <item>
-        <date>2025 04</date>
-        <action>output</action>
-        <titre>Inauguration du programme de recherche en sciences humaines et sociales FORESEE </titre>
-        <type>Seminar</type>
-        <structure>Université Grenoble Alpes</structure>
-        <lien url="https://page.hn/w7qech"/>
-    </item>
-
 
     <item>
         <date>2025 03</date>
@@ -315,6 +335,7 @@ activities
     <item>
         <date>2025 02</date>
         <action>output</action>
+        <type>training organisation</type>
         <titre>Vers une bibliométrie cohérente aux valeurs de la science ouverte</titre>
         <nom>Formation des conservateurs</nom>
         <structure>ENSSIB, Lyon</structure>
@@ -323,6 +344,7 @@ activities
     <item>
         <date>2024 12</date>
         <action>output</action>
+        <type>conference organisation</type>
         <titre>Open Science Days UGA</titre>
         <nom>Organisation et modération</nom>
         <structure>Université Grenoble Alpes</structure>
@@ -332,8 +354,8 @@ activities
     <item>
         <date>2024 10</date>
         <action>output</action>
+        <type>software</type>
         <titre>UGA Open Research Software monitor</titre>
-        <type>computer code</type>
         <lien url="https://gricad-gitlab.univ-grenoble-alpes.fr/mlarrieu/open-research-software-monitor/"></lien>
     </item>
     
@@ -341,7 +363,7 @@ activities
         <date>2024 11</date>
         <action>output</action>
         <titre>Science ouverte à GRICAD</titre>
-        <type>conférence</type>
+        <type>conference contribution</type>
         <nom>Journées des utilisateurs de GRICAD</nom>
         <structure>Université Grenoble Alpes, CNRS, INRIA</structure>
         <lien url="https://jug-2024.sciencesconf.org/"></lien>
@@ -350,7 +372,7 @@ activities
     <item>
         <date>2024 09</date>
         <action>input</action>
-        <type>formation</type>
+        <type>training participation</type>
         <nom>Management, déléguer et responsabiliser ses équipes</nom>
         <structure>CNRS, Ananta Conseil</structure>
     </item>
@@ -358,8 +380,18 @@ activities
     <item>
         <date>2024 08</date>
         <action>output</action>
+        <titre>Cartographie des unités de recherche SHS de l'UGA</titre>
+        <type>blog post</type>
+        <structure>Université Grenoble Alpes</structure>
+        <lien url="https://hal.science/hal-05901249"></lien>
+    </item>
+
+
+    <item>
+        <date>2024 08</date>
+        <action>output</action>
         <titre>Grenoble Alpes University through ROR: ensure data quality</titre>
-        <type>blogpost</type>
+        <type>blog post</type>
         <structure>Université Grenoble Alpes</structure>
         <lien url="https://hal.science/hal-04916024/"></lien>
     </item>
@@ -368,7 +400,7 @@ activities
     <item>
         <date>2024 07</date>
         <action>input</action>
-        <type>formation</type>
+        <type>training participation</type>
         <nom>ANF Protéger, valoriser et faire vivre un logiciel libre</nom>
         <structure>CNRS INSMI/INSHS</structure>
         <personnes>Matthieu Haefele, Violaine Louvet, Daniel Le Berre, François Pellegrini</personnes>
@@ -377,8 +409,8 @@ activities
     <item>
         <date>2024 06</date>
         <action>output</action>
+        <type>blog post</type>
         <titre>Combien d'identifiants ORCID pour l'Université Grenoble Alpes ?</titre>
-        <type>blogpost</type>
         <structure>Université Grenoble Alpes</structure>
         <lien url="https://gates-data-shs.gricad-pages.univ-grenoble-alpes.fr/blog/2024-05-29/ORCID-UGA-exploration"></lien>
     </item>
@@ -387,6 +419,7 @@ activities
     <item>
         <date>2024 03</date>
         <action>output</action>
+        <type>training organisation</type>
         <titre>Des données ouvertes qui bousculent l'orthodoxie bibliométrique</titre>
         <nom>Formation des bibliothécaires</nom>
         <structure>ENSSIB, Lyon</structure>
@@ -395,8 +428,8 @@ activities
     <item>
         <date>2024 03</date>
         <action>output</action>
+        <type>conference</type>
         <titre>UGA Open Research Data Monitor</titre>
-        <type>conférence</type>
         <nom>Rendez vous des 3 réseaux métiers de l'INSMI</nom>
         <structure>Université Grenoble Alpes</structure>
         <lien url="https://indico.math.cnrs.fr/event/10998/contributions/11032/"></lien>
@@ -405,8 +438,8 @@ activities
     <item>
         <date>2024 03</date>
         <action>output</action>
+        <type>software</type>
         <titre>UGA Open Research Data monitor</titre>
-        <type>computer code</type>
         <structure>Université Grenoble Alpes</structure>
         <lien url="https://mlarrieu.gricad-pages.univ-grenoble-alpes.fr/open-research-data-monitor/"></lien>
     </item>
@@ -414,6 +447,7 @@ activities
     <item>
         <date>2024 02</date>
         <action>output</action>
+        <type>training organisation</type>
         <titre>Python pour la science ouverte #py_so</titre>
         <structure>URFIST Lyon</structure>
         <lien url="https://github.com/ml4rrieu/py_so" />
@@ -422,6 +456,7 @@ activities
     <item>
         <date>2024 02</date>
         <action>output</action>
+        <type>training</type>
         <titre>Des données ouvertes qui bousculent l'orthodoxie bibliométrique</titre>
         <nom>Formation des conservateurs d'État</nom>
         <structure>ENSSIB, Lyon</structure>
@@ -430,7 +465,7 @@ activities
     <item>
         <date>2023 11</date>
         <action>input</action>
-        <type>formation</type>
+        <type>training participation</type>
         <nom>RGPD : Grands principes et bonnes pratiques de la protection des données personnelles</nom>
         <structure>Université Grenoble Alpes</structure>
         <personnes>Délégués à la protection des données</personnes>
@@ -439,6 +474,7 @@ activities
     <item>
         <date>2023 11</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Open Science Days UGA</titre>
         <nom>Interventions et modération</nom>
         <structure>Université Grenoble Alpes</structure>
@@ -448,6 +484,7 @@ activities
     <item>
         <date>2023 10</date>
         <action>input</action>
+        <type>seminar</type>
         <titre>Building up a European Open Science and Innovation University</titre>
         <structure>European University alliance of innovation, technology and engineering, UNITE!, Finland</structure>
         <lien url="https://www.unite-university.eu/unitenews/building-up-a-european-open-science-and-innovation-university"></lien>
@@ -458,7 +495,7 @@ activities
         <date>2023 10</date>
         <action>output</action>
         <titre>Données, institutions et cultures</titre>
-        <type>conférence</type>
+        <type>conference contribution slide</type>
         <nom>Rencontre nationale des Plateformes Universitaires de Données</nom>
         <structure>Université Grenoble Alpes</structure>
         <lien url="https://speakerdeck.com/mlarrieu/donnees-institutions-et-cultures"></lien>
@@ -475,6 +512,7 @@ activities
     <item>
         <date>2023 09</date>
         <action>output</action>
+        <type>conference organisation</type>
         <titre>Livre, science ouverte et logiciels libres de PKP. Journée d'étude OPUS</titre>
         <nom>Interventions, Organisaiton scientifique</nom>
         <structure>Université Paris Cité</structure>
@@ -484,6 +522,7 @@ activities
     <item>
         <date>2023 09</date>
         <action>output</action>
+        <type>research report</type>
         <titre>Pour quelles revues et publishers les chercheurs d'une université pluridisciplinaire travaillent-ils ? Cartographie des activités éditoriales à Université Paris Cité</titre>
         <lien url="https://doi.org/10.53480/LUOJ2939" />
     </item>
@@ -492,8 +531,8 @@ activities
     <item>
         <date>2023 06</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Le dessous des publications, technologies mobilisées par OPUS, plateforme éditoriale d’Université Paris Cité (poster)</titre>
-        <type>conférence</type>
         <nom>11es Journées du réseau Médici</nom>
         <structure>Université de Liège, Belgique</structure>
         <lien url="https://hal.science/hal-04112615"/>
@@ -502,15 +541,15 @@ activities
     <item>
         <date>2023 05</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Suivi des publications issues des projets ANR, retour d'expérience à Université Paris Cité</titre>
-        <type>Webinar</type>
         <structure>CasuHAL</structure>
         <lien url="https://speakerdeck.com/mlarrieu/retour-dexperience-sur-un-chantier-de-suivi-des-publications-issues-des-projets-anr" />
     </item>
 
     <item>
         <date>2023 04</date>
-        <action>input</action>
+        <type>seminar</type>
         <titre>Open Science Retreat</titre>
         <structure>Scultetus Center, Germany. Heidi Seibold</structure>
         <personne>Heidi Seibold </personne>
@@ -519,8 +558,9 @@ activities
     <item>
         <date>2023 02</date>
         <action>output</action>
+        <type>training organisation material</type>
         <titre>Bibliométrie et science ouverte</titre>
-        <nom>Formation à destination des presonnels tous azimuts</nom>
+        <nom>Formation à destination des presonnels de recherche</nom>
         <structure>URFIST Occitanie</structure>
         <lien url="https://speakerdeck.com/mlarrieu/vues-sur-la-bibliometrie" />
     </item>
@@ -528,6 +568,7 @@ activities
     <item>
         <date>2023 03</date>
         <action>output</action>
+        <type>training organisation material</type>
         <titre>Python pour la science ouverte #py_so</titre>
         <nom>Atelier pour les professionnels travaillant pour la Science ouverte</nom>
         <structure>URFIST Lyon</structure>
@@ -537,6 +578,7 @@ activities
     <item>
         <date>2023 02</date>
         <action>output</action>
+        <type>training organisation material</type>
         <titre>Bibliométrie et science ouverte</titre>
         <nom>Formation des conservateurs d'État</nom>
         <structure>ENSSIB, Lyon</structure>
@@ -546,7 +588,7 @@ activities
     <item>
         <date>2022 12</date>
         <action>input</action>
-        <type>formation</type>
+        <type>training participation</type>
         <nom>Cycle d'accompagnement des managers</nom>
         <structure>Universite Paris Cité</structure>
         <personnes>Comité direction Bibliothèque Universitaire</personnes>
@@ -556,6 +598,7 @@ activities
     <item>
         <date>2022 10</date>
         <action>output</action>
+        <type>software</type>
         <titre>French Rights Retention Strategy Monitor</titre>
         <structure>Web application</structure>
         <lien url="https://ml4rrieu.github.io/rrs" />
@@ -564,8 +607,8 @@ activities
     <item>
         <date>2022 10</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Différences disciplinaires en contexte de Science Ouverte. Étude avec les publications de HAL</titre>
-        <nom>Séminair</nom>
         <structure>CasuHAL</structure>
         <lien url="https://github.com/ml4rrieu/disciplines-differencies-hal" />
     </item>
@@ -574,6 +617,7 @@ activities
     <item>
         <date>2022 10</date>
         <action>output</action>
+        <type>other</type>
         <titre>Jury de concours : cellule accès ouvert</titre>
         <structure>INRIA</structure>
     </item>
@@ -581,6 +625,7 @@ activities
     <item>
         <date>2022 10</date>
         <action>output</action>
+        <type>training organisation material</type>
         <titre>Python pour la science ouverte #py_so</titre>
         <nom>Atelier pour les professionnels travaillant pour la Science ouverte</nom>
         <structure>URFIST Occitanie</structure>
@@ -591,6 +636,7 @@ activities
    <item>
         <date>2022 09</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Circulation des savoirs et mesure</titre>
         <nom>Modération</nom>
         <structure>Journées Médici</structure>
@@ -600,6 +646,7 @@ activities
     <item>
         <date>2022 09</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Bibliométrie et science ouverte</titre>
         <nom>Atelier 2*3h</nom>
         <structure>Journées Médici</structure>
@@ -609,6 +656,7 @@ activities
     <item>
         <date>2022 07</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>How research libraries can contribute to reform the research evaluation system</titre>
         <nom>Libraries in the Research and Innovation Landscape</nom>
         <structure>University of Ondense, Danemark</structure>
@@ -618,6 +666,7 @@ activities
     <item>
         <date>2022 06</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Différences disciplinaires en contexte de Science Ouverte. Étude avec les publications de HAL</titre>
         <nom>Document Numérique et Société, Communication scientifique et science ouverte : opportunités, tensions et paradoxes, Liège, Belgique</nom>
         <personnes>Joachim Schöpfel</personnes>
@@ -627,8 +676,8 @@ activities
     <item>
         <date>2022 06</date>
         <action>output</action>
+        <type>software</type>
         <titre>Baromètre de la Science ouverte, un outil technico-politique</titre>
-        <type>computer code</type>
         <nom>Club utilisateurs du Baromètre de la Science Ouverte</nom>
         <structure>MESR</structure>
         <lien url="https://github.com/ml4rrieu/bso_univ_paris" />
@@ -637,8 +686,8 @@ activities
     <item>
         <date>2022 06</date>
         <action>output</action>
+        <type>conference contribution</type>
         <titre>Exploiter l'API de HAL avec Python et les notebooks Jupyter</titre>
-        <type>conférence</type>
         <nom>Journées CasuHAL</nom>
         <structure>CasuHAL</structure>
         <lien url="https://github.com/ml4rrieu/py_so" />
@@ -648,8 +697,8 @@ activities
     <item>
         <date>2022 05</date>
         <action>output</action>
-        <titre>Plateforme éditoriale Université Paris Cité (poster)</titre>
-        <type>conférence</type>
+        <type>conference contribution</type>
+        <titre>Plateforme éditoriale Université Paris Cité</titre>
         <nom>Journées d'échanges sur les revues en SHS</nom>
         <structure>Réseau Repères</structure>
         <lien url="https://hal.science/hal-04078536" />
@@ -659,7 +708,7 @@ activities
   <item>
     <date>2022 04</date>
     <action>input</action>
-    <type>SPOC</type>
+    <type>training participation</type>
     <nom>QUERO (Qualité Editoriale, Référencement et Outils)</nom>
     <structure>GIS Réseau Urfist - Repères</structure>
     <lien url="https://callisto-formation.fr/?theme=fordson_c03" />
@@ -670,7 +719,7 @@ activities
         <date>2022 04</date>
         <action>output</action>
         <titre>Quel rôle pour les structures publiques dans l’accompagnement des revues vers l’édition ouverte ?</titre>
-        <type>conférence</type>
+        <type>conference contribution</type>
         <nom>Plateformes éditoriales de revues scientifiques en accès ouvert Journée d’étude</nom>
         <structure>Université de bordeaux</structure>
         <lien url="https://web.archive.org/web/20220316201741/http://bibliotheques.u-bordeaux.fr/Actualites/Lancement-d-Open-U-Journals-2024" />
@@ -679,6 +728,7 @@ activities
     <item>
         <date>2022 03</date>
         <action>output</action>
+        <type>training organisation</type>
         <titre>Bibliométrie et science ouverte</titre>
         <nom>Formation pour les doctorants, professionnels de l'IST et bibliothécaires</nom>
         <structure>URFIST Rennes</structure>
@@ -688,6 +738,7 @@ activities
     <item>
         <date>2022 02</date>
         <action>output</action>
+        <type>training organisation</type>
         <titre>Bibliométrie et science ouverte</titre>
         <nom>Formation des conservateurs d'État</nom>
         <structure>ENSSIB</structure>
@@ -698,6 +749,7 @@ activities
     <item>
         <date>2022 01</date>
         <action>output</action>
+        <type>training software</type>
         <titre>Python pour la science ouverte #py_so</titre>
         <nom>Atelier pour les professionnels travaillant pour la Science ouverte</nom>
         <structure>URFIST Occitanie</structure>
@@ -709,6 +761,7 @@ activities
     <item>
         <date>2021 12</date>
         <action>output</action>
+        <type>training material</type>
         <titre>Developing an Open Science Publishing Strategy</titre>
         <nom>Open Science Training for PhD Students</nom>
         <structure>Université de Paris</structure>
@@ -718,27 +771,29 @@ activities
 
 
     <item>
-    <date>2021 12</date>
-    <action>output</action>
-    <titre>Baromètre Science Ouverte Université de Paris : lumière sur les SHS</titre>
-    <nom>DataSHS : Des métadonnées ouvertes pour une bibliométrie au service de la recherche</nom>
-    <structure>Université de Paris</structure>
-    <lien url="https://speakerdeck.com/mlarrieu/barometre-science-ouverte-universite-de-paris-lumiere-sur-les-shs" />
+        <date>2021 12</date>
+        <action>output</action>
+        <type>conference contribution slide</type>
+        <titre>Baromètre Science Ouverte Université de Paris : lumière sur les SHS</titre>
+        <nom>DataSHS : Des métadonnées ouvertes pour une bibliométrie au service de la recherche</nom>
+        <structure>Université de Paris</structure>
+        <lien url="https://speakerdeck.com/mlarrieu/barometre-science-ouverte-universite-de-paris-lumiere-sur-les-shs" />
     </item>
 
    <item>
-    <date>2021 11</date>
-    <action>output</action>
-    <domain>musicology</domain>
-    <titre>The Analysis of Computer Music Works with the Help of Code: Six specific features of the code to consider</titre>
-    <nom>Electroacoustic Music Conference</nom>
-    <structure>De Montfort University</structure>
-    <lien url="https://hal.archives-ouvertes.fr/hal-03774683"/> 
-  </item>
+       <date>2021 11</date>
+        <action>output</action>
+        <type>conference article</type>
+        <titre>The Analysis of Computer Music Works with the Help of Code: Six specific features of the code to consider</titre>
+        <nom>Electroacoustic Music Conference</nom>
+        <structure>De Montfort University</structure>
+        <lien url="https://hal.archives-ouvertes.fr/hal-03774683"/> 
+   </item>
 
    <item>
     <date>2021 11</date>
     <action>output</action>
+    <type>training organisation slide</type>
     <titre>Vues sur la bibliométrie</titre>
     <nom>Formation pour les doctorants, professionnels de l'IST et bibliothécaires</nom>
     <structure>URFIST Occitanie</structure>
@@ -748,7 +803,7 @@ activities
   <item>
     <date>2021 10</date>
     <action>output</action>
-    <domain>musicology</domain>
+    <type>conference contribution</type>
     <titre>Archiver et Ouvrir le code de la Computer Music</titre>
     <nom>Collaborative preservation for music with electronics</nom>
     <structure>MSH Paris-Nord </structure>
@@ -758,6 +813,7 @@ activities
    <item>
     <date>2021 09</date>
     <action>output</action>
+    <type>journal article</type>
     <titre>Ouvrir l’accès aux dernières publications de son établissement avec HAL </titre>
     <nom>Bulletin des bibliothèques de France</nom>
     <structure>ENSSIB</structure>
@@ -767,7 +823,7 @@ activities
   <item>
     <date>2021 08</date>
     <action>output</action>
-    <domain>musicology</domain>
+    <type>journal article</type>
     <titre>An Analysis of “nyx” (2017), a Computer Music Work by Kerry Hagan</titre>
     <nom>Computer Music Journal</nom>
     <structure>MIT Press</structure>
@@ -777,7 +833,7 @@ activities
   <item>
     <date>2021 07</date>
     <action>output</action>
-    <domain>musicology</domain>
+    <type>conference article</type>
     <titre>Éléments théoriques pour saisir le code de la computer music en analyse musicale</titre>
     <nom>Journée d'Informatique Musicale</nom>
     <structure>AFIM</structure>
@@ -787,6 +843,7 @@ activities
   <item>
     <date>2021 06</date>
     <action>output</action>
+    <type>conference contribution</type>
     <titre>Science Ouverte et suivi des publications</titre>
     <nom>Journée d'étude sur le suivi des publications</nom>
     <structure>URFIST</structure>
@@ -796,6 +853,7 @@ activities
    <item>
     <date>2021 02</date>
     <action>output</action>
+    <type>training organisation material</type>
     <titre>Vues sur la bibliométrie</titre>
     <nom>Formation des conservateurs d'État</nom>
     <structure>ENSSIB</structure>
@@ -805,6 +863,7 @@ activities
    <item>
     <date>2021 01</date>
     <action>output</action>
+    <type>other</type>
     <titre>Interview de Catherine Cardon, la doyenne de HAL</titre>
     <structure>Casuhal</structure>
     <lien url="https://web.archive.org/web/20210316151254/https://www.casuhal.org/2021/01/25/catherine-cardon-interview-de-la-doyenne-de-hal/"></lien>
@@ -813,7 +872,7 @@ activities
   <item>
     <date>2020 12</date>
     <action>output</action>
-    <domain>musicology</domain>
+    <type>conference article</type>
     <titre>Le code de la « computer music », quelles utilisations en analyse musicale ? Contextualisation et exemple avec l’Interactive aural analysis</titre>
     <nom>Revue Francophone d'Informatique Musicale</nom>
     <structure>AFIM</structure>
@@ -823,8 +882,8 @@ activities
    <item>
     <date>2020 12</date>
     <action>output</action>
+    <type>webinar</type>
     <titre>Retour sur les enquêtes au sujet des données de la recherche</titre>
-    <nom>Modération</nom>
     <structure>Couperin, Groupe de travail Science ouverte, Données de la recherche</structure>
     <lien url="https://visiodata2.sciencesconf.org/"></lien>
   </item>
@@ -832,9 +891,8 @@ activities
   <item>
     <date>2020 10</date>
     <action>output</action>
-    <domain>musicology</domain>
     <titre>nyx de Kerry Hagan, le Chaos comme source d'inspiration</titre>
-    <type>conférence</type>
+    <type>conference article</type>
     <nom>Journées d'Informatique Musicale</nom>
     <structure>Université de Strasbourg </structure>
     <lien url="https://hal.archives-ouvertes.fr/hal-02986013" />
@@ -844,6 +902,7 @@ activities
   <item>
     <date>2020 10</date>
     <action>output</action>
+    <type>other</type>
     <titre>Participez à l'accès ouvert !</titre>
     <nom>Argumentaire réalisé dans le contexte de la COVID-19 et de l'open access week</nom>
     <structure>UVSQ</structure>
@@ -853,6 +912,7 @@ activities
   <item>
     <date>2020 09</date>
     <action>output</action>
+    <type>training contribution</type>
     <titre>Piloter la science ouverte dans son établissement</titre>
     <nom>Formations continues</nom>
     <structure>ENSSIB</structure>
@@ -862,7 +922,7 @@ activities
   <item>
     <date>2020 09</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Invitation aux données de la recherche</nom>
     <structure>URFIST Paris</structure>
     <personnes>Justine Ancelin-Fabre</personnes>
@@ -898,7 +958,7 @@ activities
   <item>
     <date>2020 02</date>
     <action>output</action>
-    <!-- <docType>slides</docType> -->
+    <type>conference organisation</type>
     <titre>La Bibliométrie à l’heure de la Science Ouverte</titre>
     <nom>Formation des conservateurs d'État</nom>
     <structure>ENSSIB</structure>
@@ -907,8 +967,8 @@ activities
   <item>
     <date>2019 12</date>
     <action>output</action>
-    <titre>Introduction à la bibliométrie</titre>
-    <type>formation doctorale</type>
+    <type>training material</type>
+    <titre>Introduction à la bibliométrie. Formaition doctorale</titre>
     <structure>UVSQ</structure>
     <lien url="http://maxence.larri.eu/stable/2019-bilbiometrie.html"></lien>
   </item>
@@ -916,7 +976,7 @@ activities
   <item>
     <date>2019 12</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>FaiR ou Fair-RR? Réutilisation vs Recherche Reproductible?</nom>
     <structure>CNRS Dialogu'IST</structure>
     <personnes>Fabien Borget, Sabrina Granger, Daniel Jacob</personnes>
@@ -925,7 +985,7 @@ activities
   <item>
     <date>2019 11</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Médiatiser la bibliométrie auprès des chercheurs</nom>
     <structure>URFIST</structure>
     <personnes>Solenn Bihan</personnes>
@@ -934,8 +994,8 @@ activities
 	<item>
     <date> 2019 11</date>
     <action>output</action>
-    <domain>musicology</domain>
-    <titre> A Consideration of the Code of Computer Music as Writing, and Some Thinking on Analytical Theories</titre>
+    <type>journal article</type>
+    <titre>A Consideration of the Code of Computer Music as Writing, and Some Thinking on Analytical Theories</titre>
     <nom>Organised Sound</nom>
     <structure>Cambridge University Press</structure>
     <lien url="https://hal.archives-ouvertes.fr/hal-02386818"></lien>
@@ -953,6 +1013,7 @@ activities
 <item>
     <date>2019 08</date>
     <action>output</action>
+    <type>journal article</type>
     <titre>Retour sur les 3e journées CasuHal 2019</titre>
     <nom>Bulletin des bibliothèques de France (BBF)</nom>
     <structure>ENSSIB.</structure>
@@ -962,7 +1023,7 @@ activities
   <item>
     <date>2019 07</date>
     <action>input</action>
-    <type>conférence</type>
+    <type>webinar</type>
     <nom>Ranking Best Practices Workshop</nom>
     <structure>Université Paris Saclay</structure>
   </item>
@@ -970,16 +1031,8 @@ activities
   <item>
     <date>2019 03</date>
     <action>output</action>
+    <type>training organisation</type>
     <titre>Open Access and Scholarly Communication</titre>
-    <nom>Seminar</nom>
-    <structure>University of Limerick</structure>
-  </item>
-
-  <item>
-    <date>2019 02</date>
-    <action>output</action>
-    <domain>musicology</domain>
-    <titre>Computer music and Analysis. Introduction and specific features of the code</titre>
     <nom>Seminar</nom>
     <structure>University of Limerick</structure>
   </item>
@@ -987,7 +1040,7 @@ activities
   <item>
     <date>2019 01</date>
     <action>output</action>
-    <domain>musicology</domain>
+    <type>conference article</type>
     <titre>Les partitions virtuelles de Philippe Manoury, illustration avec le module Chapo de Jupiter (1987)</titre>
     <nom>Journées d'Informatique Musicale</nom>
     <structure>Université de Bordeaux. <b>Prix jeune chercheur AFIM 2019</b></structure>
@@ -995,8 +1048,9 @@ activities
   </item>
 
   <item>
-    <date> 2018 12</date>
+    <date>2018 12</date>
     <action>output</action>
+    <type>conference contribution poster</type>
     <titre>Évaluer la Science Ouverte, les principes de la déclaration DORA</titre>
     <nom>Journées Nationales de la Science Ouverte</nom>
     <structure>Comité pour la Science Ouverte </structure>
@@ -1006,7 +1060,7 @@ activities
   <item>
     <date>2018 12</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Manager</nom>
     <structure>SIC Formation</structure>
     <personnes>Émilie Labarthe</personnes>
@@ -1015,8 +1069,9 @@ activities
   <item>
     <date>2018 11</date>
     <action>output</action>
+    <type>conference contribution slides</type>
     <titre>Quelles fonctionnalitées pour valoriser une archive ouverte ? </titre>
-    <nom>Formation "Promouvoir et valoriser l'open access"</nom>
+    <nom>"Promouvoir et valoriser l'open access"</nom>
     <structure>ENSSIB</structure>
     <lien url="https://speakerdeck.com/mlarrieu/quelles-fonctionnalitees-pour-valoriser-une-archive-ouverte"></lien>
   </item>
@@ -1025,8 +1080,7 @@ activities
   <item>
     <date>2018 11</date>
     <action>input</action>
-    <domain>musicology</domain>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>English expert level - TOEIC</nom>
     <structure>Université Angers</structure>
     <personnes>Isabelle Menard</personnes>
@@ -1035,7 +1089,7 @@ activities
   <item>
     <date>2018 11</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Déléguer et responsabiliser</nom>
     <structure>SIC Formation</structure>
     <personnes>Marie Line LE BONNIEC</personnes>
@@ -1044,6 +1098,7 @@ activities
   <item>
     <date>2018 10</date>
     <action>output</action>
+    <type>conference organisation</type>
     <titre>Open Access et implication des chercheurs </titre>
     <nom>Modération, journée d'étude</nom>
     <structure>Université d'Angers</structure>
@@ -1053,8 +1108,9 @@ activities
   <item>
     <date>2018 06</date>
     <action>output</action>
+    <type>other</type>
     <titre>Éclairer l'Open Acess</titre>
-    <nom>Argumentaire réalisée pour le site web</nom>
+    <nom>Argumentaire réalisé pour le site web</nom>
     <structure>Université d'Angers</structure>
     <lien url="http://www.univ-angers.fr/fr/recherche/pour-une-science-ouverte/open-access-et-open-data.html"></lien>
   </item>
@@ -1062,16 +1118,17 @@ activities
   <item>
     <date> 2018 06</date>
     <action>output</action>
-    <titre> l'Archive Ouverte Okina </titre>
-    <nom>intervention donnée dans le cadre du "Forum des archives ouvertes"</nom>
+    <type>conference contribution slides</type>
+    <titre>l'Archive Ouverte Okina </titre>
+    <nom>"Forum des archives ouvertes"</nom>
     <structure>SciencePo </structure>
-    <lien url="http://okina.univ-angers.fr/publications/ua17044"></lien>
+    <lien url="https://univ-angers.hal.science/hal-02571932/"></lien>
   </item>
 
   <item>
     <date>2018 05</date>
     <action>input</action>
-    <type>conférence</type>
+    <type>conference participation</type>
     <nom>Journée CasuHAL </nom>
     <structure>MSH de Dijon </structure>
     <personnes>Serge Bauin, Lionel Morel, Frédérique Helein ... </personnes>
@@ -1080,7 +1137,7 @@ activities
   <item>
     <date>2018 05</date>
     <action>output</action>
-    <domain>musicology</domain>
+    <type>conference article</type>
     <titre>Outils informatiques et analyse musicale: représenter le routing de Jupiter</titre>
     <nom>Journées d'Informatique Musicale</nom>
     <structure>Université de Picardie </structure>
@@ -1091,7 +1148,7 @@ activities
   <item>
     <date>2018 05</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Le paysage de l'Open Access</nom>
     <structure>UFRIST Rennes</structure>
     <personnes>Hans Dillaerts</personnes>
@@ -1100,7 +1157,7 @@ activities
   <item>
     <date>2018 05</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>J.e-cours : Panorama et catalogage des identifiants de personnes et structures</nom>
     <structure>Abes</structure>
     <personnes>François Mistral</personnes>
@@ -1109,7 +1166,7 @@ activities
   <item>
     <date>2018 01</date>
     <action>input</action>
-    <type>Conférence</type>
+    <type>conference participation</type>
     <nom>Journées Science Ouverte 2018 : 100% Open Access : initiatives pour une transition réussie</nom>
     <structure>Couperin</structure>
     <personnes>V Proudman, A Beretz, JP Finance, JL Roch, K Becking, R Schimmer</personnes>
@@ -1118,7 +1175,7 @@ activities
   <item>
     <date>2018 01</date>
     <action>output</action>
-    <domain>musicology</domain>
+    <type>PhD dissertation</type>
     <titre>Analyse des musiques d'informatique, vers une intégration de l'artefact : propositions théorique et application sur Jupiter(1987) de Philiippe Manoury</titre>
     <nom>Thèse de doctorat (PhD)</nom>
     <structure>Université Paris-Est</structure>
@@ -1129,7 +1186,7 @@ activities
   <item>
     <date>2017 12</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Twitter comme outil académique</nom>
     <structure>UFRIST Paris</structure>
     <personnes>Aline Bouchard</personnes>
@@ -1138,7 +1195,7 @@ activities
 
     <date>2017 11</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>séminaire doctoral : approches textométriques</nom>
     <structure>Univ. Paris-Est</structure>
     <personnes>Jean-Marc Leblanc</personnes>
@@ -1147,7 +1204,7 @@ activities
   <item>
     <date>2017 10</date>
     <action>input</action>
-    <type>Conférence</type>
+    <type>conference participation</type>
     <nom>Open Access Week</nom>
     <structure>ENS Paris</structure>
     <personnes>Lionel Maurel, Marie Farge, Frédéric Hélein, Claude Didry</personnes>
@@ -1156,6 +1213,7 @@ activities
   <item>
     <date>2017 10</date>
     <action>output</action>
+    <type>conference participation</type>
     <titre>Pourquoi publier en Open Access ?</titre>
     <nom>intervention dans le cadre de l'Open Access Week</nom>
     <structure>UPEM</structure>
@@ -1165,7 +1223,7 @@ activities
   <item>
     <date>2017 10</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Administrer un portail HAL</nom>
     <structure>CCSD</structure>
     <personnes>Bénédicte Kuntziger </personnes>
@@ -1174,24 +1232,16 @@ activities
   <item>
     <date>2017 06</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>La publication scientifique aujourd'hui en sciences humaines et sociales</nom>
     <structure>UFRIST</structure>
     <personnes>Annaïg MAHE</personnes>
   </item>
 
   <item>
-    <date>2017 06</date>
-    <action>output</action>
-    <titre> Rapport bibliométrique 2017</titre>
-    <docType>rapport interne</docType>
-    <structure>UPEM</structure>
-  </item>
-
-  <item>
     <date>2017 05</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>ResearcherID, ORCID, IdHAL... Enjeux et perspectives des identifiants chercheurs</nom>
     <structure>UFRIST Paris</structure>
     <personnes>Aline Bouchard</personnes>
@@ -1200,7 +1250,7 @@ activities
   <item>
     <date>2017 05</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Panorama, organisation des projets IST de la recherche</nom>
     <structure>ENSSIB</structure>
     <personnes>Joanna Janik</personnes>
@@ -1209,7 +1259,7 @@ activities
   <item>
     <date>2017 03</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Academia, ResearchGate… : atouts et enjeux des réseaux sociaux académiques</nom>
     <structure>UFRIST Paris</structure>
     <personnes>Aline Bouchard</personnes>
@@ -1218,7 +1268,7 @@ activities
   <item>
     <date>2017 03</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Altmetrics: nouvelles mesures d'impact de la recherche</nom>
     <structure>UFRIST Paris</structure>
     <personnes>Annaïg Mahe</personnes>
@@ -1227,10 +1277,8 @@ activities
   <item>
     <date>2017 02</date>
     <action>output</action>
-    <domain>musicology</domain>
-    <docType>slides</docType>
+    <type>conference article</type>
     <titre>Une Analyse de la section 6 de Jupiter</titre>
-    <type>conférence</type>
     <nom>Analyse, recodage et appropriation de la partie électronique des œuvres</nom>
     <structure>Paris VIII</structure>
     <lien url="https://hal.archives-ouvertes.fr/hal-01472842"/>
@@ -1239,7 +1287,7 @@ activities
   <item>
     <date>2016 12</date>
     <action>input</action>
-    <type>conférence</type>
+    <type>conference participation</type>
     <nom>Journée d'étude sur le TDM</nom>
     <structure>ADBU</structure>
     <personnes>Julien Roche</personnes>
@@ -1248,7 +1296,7 @@ activities
   <item>
     <date>2016 11</date>
     <action>input</action>
-    <type>conférence</type>
+    <type>conference participation</type>
     <nom>Open Access Week </nom>
     <structure>Paris VIII</structure>
     <personnes>Agnès Magron, Lionel Maurel</personnes>
@@ -1257,18 +1305,16 @@ activities
   <item>
     <date>2016 11</date>
     <action>output</action>
-    <domain>musicology</domain>
-    <docType>slides</docType>
+    <type>conference contribution</type>
     <titre>Artefact technologique et analyse musicale en computer music</titre>
-    <type>conférence</type>
     <nom>Doctoriales</nom>
-    <structure>UPE</structure>
+    <structure>Université Paris-Est</structure>
   </item>
 
   <item>
     <date>2016 05</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Modalité d'évaluation de la recherche en SHS</nom>
     <structure>UFRIST Paris</structure>
     <personnes>Manuel Durand Barthez</personnes>
@@ -1285,7 +1331,7 @@ activities
   <item>
     <date>2016 01</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Bibliométrie : modèles, outils et méthodes</nom>
     <structure>UFRIST</structure>
     <personnes>Manuel Durand Barthez</personnes>
@@ -1294,16 +1340,15 @@ activities
   <item>
     <date>2015 12</date>
     <action>input</action>
-    <type>formation</type>
-    <nom>​La visualisation de données avec Gephi + Cartographie et visualisation de données</nom>
-    <structure>URFscholarlyCom</structure>
+    <type>training participation</type>
+    <nom>La visualisation de données avec Gephi + Cartographie et visualisation de données</nom>
     <personnes>Denis PARADE</personnes>
   </item>
 
   <item>
     <date>2015 11</date>
     <action>input</action>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Les nouveaux horizons des données de bibliothèques : le web de données et ses enjeux</nom>
     <structure>ENSSIB</structure>
   </item>
@@ -1311,7 +1356,7 @@ activities
   <item>
     <date>2015 11</date>
     <action>input</action>
-    <type>Conférence</type>
+    <type>conference participation</type>
     <nom>Open Access Week</nom>
     <structure>ENPC</structure>
     <personnes>Michael Bon </personnes>
@@ -1320,17 +1365,16 @@ activities
   <item>
     <date>2015 11</date>
     <action>input</action>
-    <type>conférence</type>
+    <type>conference participation</type>
     <nom>La Science Ouverte en marche</nom>
     <structure>Couperin</structure>
-    <personnes>Jean-Pierre Finance,José Cotta, Sami Kassab, Sijbolt Noorda, Michaël Bon, Leo Waaijers</personnes>
+    <personnes>Jean-Pierre Finance, José Cotta, Sami Kassab, Sijbolt Noorda, Michaël Bon, Leo Waaijers</personnes>
   </item>
 
   <item>
     <date>2014 11</date>
     <action>input</action>
-    <domain>musicology</domain>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Enseigner : affirmer sa présence face à un groupe</nom>
     <structure>Université Paris Est</structure>
   </item>
@@ -1338,10 +1382,8 @@ activities
   <item>
     <date>2014 09</date>
     <action>output</action>
-    <domain>musicology</domain>
-    <docType>poster </docType>
+    <type>conference poster</type>
     <titre>Apprehending works of computer music through a representation of the code   </titre>
-    <type>conférence</type>
     <nom> International Conference of Students of Systematic Musicology </nom>
     <structure>Goldsmith university, London</structure>
     <lien url="https://hal.archives-ouvertes.fr/hal-01371951" />
@@ -1349,21 +1391,9 @@ activities
   </item>
 
   <item>
-    <date>2014 06</date>
-    <action>output</action>
-    <domain>musicology</domain>
-    <docType>slides</docType>
-    <titre>Des traces numériques pour appréhender les œuvres</titre>
-    <type>conférence</type>
-    <nom>BarCamp E-arts</nom>
-    <structure>UPEM</structure>
-  </item>
-
-  <item>
     <date>2014 01</date>
     <action>input</action>
-    <domain>musicology</domain>
-    <type>formation</type>
+    <type>training participation</type>
     <nom>Epistémologie et philosophies des sciences</nom>
     <structure>ENPC</structure>
     <personnes>Nicolas Bouleau</personnes>

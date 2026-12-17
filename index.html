@@ -1,40 +1,160 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <link rel="alternate" href="https://maxence.larri.eu/" hreflang="en" />
-  <link href="https://fonts.googleapis.com/css?family=Karla|Montserrat|Roboto" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="style.css" />
+  <title>Maxence Larrieu – Open science, research data &amp; scholarly communication</title>
+  <meta name="description" content="Maxence Larrieu, data steward at Université Grenoble Alpes (GRICAD). PhD in digital humanities (2018). Leads TSOSI.org, a data platform for funding open science infrastructures, and previously OPUS, a diamond open access publishing platform.">
+  <meta name="author" content="Maxence Larrieu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://maxence.larri.eu/">
+  <link rel="me" href="https://orcid.org/0000-0002-1834-3007">
+  <link rel="me" href="https://github.com/ml4rrieu">
 
-  <meta name="keywords" content="Larrieu, Maxence, Larrieu Maxence, scientific communication, open access, open science">
-  <meta name="description" content="Maxence Larrieu personnal website">
-  <meta name="author" content="Maxence Larrieu" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-  
+  <!-- Open Graph / social previews -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Maxence Larrieu">
+  <meta property="og:title" content="Maxence Larrieu – Open science, research data &amp; scholarly communication">
+  <meta property="og:description" content="Data steward at Université Grenoble Alpes (GRICAD). Leads TSOSI and previously OPUS, a diamond open access publishing platform.">
+  <meta property="og:url" content="https://maxence.larri.eu/">
+  <meta property="og:image" content="https://maxence.larri.eu/portrait.jpg">
+  <meta property="og:image:width" content="250">
+  <meta property="og:image:height" content="250">
+  <meta property="og:image:alt" content="Portrait of Maxence Larrieu">
+  <meta property="og:locale" content="en_GB">
+  <meta property="profile:first_name" content="Maxence">
+  <meta property="profile:last_name" content="Larrieu">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@ml4rrieu">
+  <meta name="twitter:image" content="https://maxence.larri.eu/portrait.jpg">
+
+  <!-- Performance: connect early to font hosts, swap fonts so text renders immediately -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla&amp;family=Montserrat&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-  <title>Maxence Larrieu</title>
-
+  <!-- Structured data (schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://maxence.larri.eu/#website",
+        "url": "https://maxence.larri.eu/",
+        "name": "Maxence Larrieu",
+        "inLanguage": "en",
+        "author": { "@id": "https://maxence.larri.eu/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://maxence.larri.eu/#webpage",
+        "url": "https://maxence.larri.eu/",
+        "isPartOf": { "@id": "https://maxence.larri.eu/#website" },
+        "mainEntity": { "@id": "https://maxence.larri.eu/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://maxence.larri.eu/#person",
+        "name": "Maxence Larrieu",
+        "url": "https://maxence.larri.eu/",
+        "image": "https://maxence.larri.eu/portrait.jpg",
+        "jobTitle": "Data steward",
+        "description": "Data steward at Université Grenoble Alpes. Works on open science, research data and open science infrastructures; leads TSOSI.",
+        "worksFor": {
+          "@type": "CollegeOrUniversity",
+          "name": "Université Grenoble Alpes",
+          "url": "https://www.univ-grenoble-alpes.fr/",
+          "sameAs": "https://ror.org/02rx3b187"
+        },
+        "knowsAbout": ["Open science", "Open access", "Research data management", "Scholarly communication"],
+        "sameAs": [
+          "https://orcid.org/0000-0002-1834-3007",
+          "https://www.wikidata.org/wiki/Q133445427",
+          "https://cv.hal.science/maxence-larrieu",
+          "https://www.idref.fr/22554461X",
+          "https://scholar.google.fr/citations?user=kNU7mtIAAAAJ",
+          "https://www.linkedin.com/in/maxence-larrieu-a09343383/",
+          "https://github.com/ml4rrieu"
+        ]
+      },
+      {
+        "@type": "Project",
+        "@id": "https://tsosi.org/#organization",
+        "name": "TSOSI",
+        "alternateName": "Transparency to Sustain Open Science Infrastructure",
+        "url": "https://tsosi.org",
+        "description": "A data platform which aims to broaden financial support for open science infrastructures.",
+        "founder": { "@id": "https://maxence.larri.eu/#person" }
+      },
+      {
+        "@type": "Project",
+        "@id": "https://opus.u-paris.fr/#project",
+        "name": "OPUS",
+        "url": "https://opus.u-paris.fr",
+        "description": "A diamond open access publishing platform running on PKP free software.",
+        "member": { "@id": "https://maxence.larri.eu/#person" }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://hal.science/hal-05265779v1#article",
+        "name": "OpenAlex vs. Web of Science : qui sert le mieux l\u2019UGA ?",
+        "url": "https://hal.science/hal-05265779v1",
+        "inLanguage": "fr",
+        "author": { "@id": "https://maxence.larri.eu/#person" },
+        "publisher": { "@type": "CollegeOrUniversity", "name": "Universit\u00e9 Grenoble Alpes" }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://doi.org/10.1146/katina-091125-1#article",
+        "name": "How a New Data Platform Sheds Light on Open Science Funding",
+        "url": "https://doi.org/10.1146/katina-091125-1",
+        "identifier": "https://doi.org/10.1146/katina-091125-1",
+        "inLanguage": "en",
+        "author": { "@id": "https://maxence.larri.eu/#person" },
+        "isPartOf": { "@type": "Periodical", "name": "Katina" },
+        "publisher": { "@type": "Organization", "name": "Annual Reviews" }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://doi.org/10.53480/LUOJ2939#article",
+        "name": "Pour quelles revues et publishers les chercheurs d'une universit\u00e9 pluridisciplinaire travaillent-ils ? Cartographie des activit\u00e9s \u00e9ditoriales \u00e0 Universit\u00e9 Paris Cit\u00e9",
+        "url": "https://doi.org/10.53480/LUOJ2939",
+        "identifier": "https://doi.org/10.53480/LUOJ2939",
+        "inLanguage": "fr",
+        "author": { "@id": "https://maxence.larri.eu/#person" }
+      }
+    ]
+  }
+  </script>
 </head>
   <body>
 
-    <div id="menu">
-      <a class="active" href="index.html">About</a>
-      <a href="activities.html">Activities</a>
-   </div>
+    <header id="site-header">
+      <h1 class="site-name"><strong>Maxence Larrieu</strong>
+        <span class="tagline">Research Data steward · Open science</span></h1>
+      <nav id="menu" aria-label="Main">
+        <a class="active" href="index.html" aria-current="page">About</a>
+        <a href="activities.html">Activities</a>
+      </nav>
+    </header>
 
  <div id="corps">
 
+  <main>
   <p class="presentation">
-    Welcome to my website! I am <strong style="font-size:120%;">Maxence Larrieu</strong> and I have been working in scholarly communication and open science since 2015. My latest project is <b>TSOSI</b>, a data platform which aims to broaden financial support for <b>open infrastructures</b>. See more <a href="https://tsosi.org" target="_blank">tsosi.org</a>. Another project I previously led is <b>OPUS</b>, a diamond open access publishing platform running on <b>PKP free softwares</b>: <a href="https://opus.u-paris.fr" target="_blank">opus.u-paris.fr</a>.
-  </p> <br/>
+    Welcome to my professionnal website! I have been working in scholarly communication and open science since 2015. My latest project is <b>TSOSI</b>, a web platform which aims to broaden financial support for <b>open infrastructures</b>. See more <a href="https://tsosi.org" target="_blank" rel="noopener">tsosi.org</a>. Another project I previously led is <b>OPUS</b>, a diamond open access publishing platform running on <b>PKP free software</b>: <a href="https://opus.u-paris.fr" target="_blank" rel="noopener">opus.u-paris.fr</a>.
+  </p>
 
   <p class="presentation">
-    I work at Grenoble Alpes University, at the <a href="https://gricad.univ-grenoble-alpes.fr" target="_blank">GRICAD laboratory</a>, with a focus on <b>research data</b>. In open science I am interested in <b>policies</b>, <b>technology</b>, and more broadly the ecosystem of <b>scientific knowledge</b>. You can view my <a href="activities.html">activities on this dedicated page</a> and feel free to contact me at the address below.
-  </p><br />
+    I work at Grenoble Alpes University, at the <a href="https://gricad.univ-grenoble-alpes.fr" target="_blank" rel="noopener">GRICAD laboratory</a>, with a focus on <b>research data</b>. In open science I am interested in <b>policies</b>, <b>technology</b>, and more broadly the ecosystem of <b>scientific knowledge</b>. You can view my past <a href="activities.html">activities on this page</a> and feel free to contact me at the address below.
+  </p>
+  </main>
 
  <footer id="site-footer">
   
@@ -44,30 +164,31 @@
 
   <div class="networks">
     <a href="https://www.linkedin.com/in/maxence-larrieu-a09343383/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" width="400" height="400" loading="lazy" decoding="async">
     </a>
     <a href="https://orcid.org/0000-0002-1834-3007" target="_blank" rel="noopener noreferrer" title="ORCID">
-      <img src="orcid-icon.svg" alt="ORCID iD">
+      <img src="orcid-icon.svg" alt="ORCID iD" width="32" height="32" loading="lazy" decoding="async">
     </a>
     <a href="https://cv.hal.science/maxence-larrieu" target="_blank" rel="noopener noreferrer" title="HAL">
-      <img src="logo-hal.png" alt="HAL" class="logo-hal">
+      <img src="logo-hal.png" alt="HAL" class="logo-hal" width="716" height="276" loading="lazy" decoding="async">
     </a>
     <a href="https://github.com/ml4rrieu" target="_blank" rel="noopener noreferrer" title="GitHub">
-      <img src="logoGithub.png" alt="GitHub">
+      <img src="logoGithub.png" alt="GitHub" width="225" height="225" loading="lazy" decoding="async">
     </a>
     <a href="https://www.flickr.com/people/166613699@N03/" target="_blank" rel="noopener noreferrer" title="Flickr">
-      <img src="logoFlickr.png" alt="Flickr">
+      <img src="logoFlickr.png" alt="Flickr" width="400" height="400" loading="lazy" decoding="async">
     </a>
     <a rel="me" href="https://social.sciences.re/@mlarrieu" target="_blank" title="Mastodon">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Mastodon_logotype_%28simple%29_new_hue.svg" alt="Mastodon">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Mastodon_logotype_%28simple%29_new_hue.svg" alt="Mastodon" width="216" height="232" loading="lazy" decoding="async">
     </a>
-    <a href="https://twitter.com/ml4rrieu" target="_blank" rel="noopener noreferrer" title="Twitter">
-      <img src="logoTwitter.png" alt="Twitter">
+    <a href="https://twitter.com/ml4rrieu" target="_blank" rel="noopener noreferrer" title="X">
+      <img src="logoTwitter.png" alt="X" width="400" height="400" loading="lazy" decoding="async">
     </a>
   </div>
 
   <p class="credits">Maxence Larrieu · 2026 · CC-BY</p>
 </footer>
+ </div>
 
 
 

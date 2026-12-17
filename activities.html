@@ -1,75 +1,208 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <link rel="alternate" href="https://maxence.larri.eu/" hreflang="en" />
-  <link href="https://fonts.googleapis.com/css?family=Karla|Montserrat|Roboto" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="style.css" />
+  <title>Activities – Maxence Larrieu</title>
+  <meta name="description" content="Talks, reports, publications, trainings and other open science activities of Maxence Larrieu: open access, research data, open infrastructures, TSOSI and OPUS.">
+  <meta name="author" content="Maxence Larrieu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://maxence.larri.eu/activities.html">
 
-  <meta name="keywords" content="Larrieu, Maxence, Larrieu Maxence, scientific communication, open access, open science">
-  <meta name="description" content="Maxence Larrieu personnal website">
-  <meta name="author" content="Maxence Larrieu" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Maxence Larrieu">
+  <meta property="og:title" content="Activities – Maxence Larrieu">
+  <meta property="og:description" content="Talks, reports, publications and trainings in open science, open access and research data.">
+  <meta property="og:url" content="https://maxence.larri.eu/activities.html">
+  <meta property="og:image" content="https://maxence.larri.eu/portrait.jpg">
+  <meta property="og:image:width" content="250">
+  <meta property="og:image:height" content="250">
+  <meta property="og:image:alt" content="Portrait of Maxence Larrieu">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@ml4rrieu">
+  <meta name="twitter:image" content="https://maxence.larri.eu/portrait.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla&amp;family=Montserrat&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-   
-  <title>Maxence Larrieu</title>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://maxence.larri.eu/activities.html#webpage",
+    "url": "https://maxence.larri.eu/activities.html",
+    "name": "Activities – Maxence Larrieu",
+    "inLanguage": "en",
+    "isPartOf": { "@id": "https://maxence.larri.eu/#website" },
+    "about": { "@id": "https://maxence.larri.eu/#person" },
+    "author": { "@id": "https://maxence.larri.eu/#person" }
+  }
+  </script>
 
 <script>
-function loadXMLDoc(filename){
-  if (window.ActiveXObject){
-    xhttp = new ActiveXObject("Msxml2.XMLHTTP");
-  }
-  else {
-    xhttp = new XMLHttpRequest();
-  }
-  xhttp.open("GET", filename, false);
-  try {xhttp.responseType = "msxml-document"} catch(err) {} // Helping IE11
-  xhttp.send("");
-  return xhttp.responseXML;
+// Groups (Type filter) and tags (after the date) come from activity-types.json:
+// edit that file to change how a <type> value is shown.
+const norm = s => (s || "").trim().toLowerCase();
+const asList = v => (v === undefined ? [] : Array.isArray(v) ? v : [v]).map(norm);
+const hasWord = (text, word) => new RegExp("\\b" + word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i").test(text);
+
+function matches(rule, type, action) {
+  const m = rule.match || {};
+  const t = norm(type);
+  if (m.type !== undefined && !asList(m.type).includes(t)) return false;
+  if (m.typeStartsWith !== undefined && !asList(m.typeStartsWith).some(p => t.startsWith(p))) return false;
+  if (m.action !== undefined && !asList(m.action).includes(norm(action))) return false;
+  return true;
 }
 
-function displayResult(xslFileName){
-  xml = loadXMLDoc("activities.xml");
-  xsl = loadXMLDoc(xslFileName);
-  // code for IE
-  if (window.ActiveXObject || xhttp.responseType == "msxml-document") {
-    ex = xml.transformNode(xsl);
-    document.getElementById("showData").innerHTML = ex;
-    }
-  // code for Chrome, Firefox, Opera, etc.
-  else if (document.implementation && document.implementation.createDocument) {
-    xsltProcessor = new XSLTProcessor();
-    xsltProcessor.importStylesheet(xsl);
-    var temp = document.getElementById("showData") ;
-    while(temp.firstChild){ // delete all ancient data
-      temp.removeChild(temp.firstChild);
-      resultDocument = xsltProcessor.transformToFragment(xml, document);
-    }
-    document.getElementById("showData").appendChild(resultDocument);
+function classify(config, type, action) {
+  const rule = config.rules.find(r => matches(r, type, action)) || config.fallback;
+  const extraWords = config.extraTags.flatMap(e => e.typeContains);
+  // "$type" = the raw type without the extra-tag words (e.g. "training organisation slide" -> "training organisation")
+  const cleanType = extraWords.reduce((s, w) => s.replace(new RegExp("\\s*\\b" + w + "\\b", "gi"), ""), type).trim();
+  const tags = rule.tags.map(t => (t === "$type" ? cleanType : t)).filter(Boolean);
+  for (const e of config.extraTags) {
+    if (e.typeContains.some(w => hasWord(type, w)) && !tags.includes(e.tag)) tags.push(e.tag);
+  }
+  return { group: rule.group, tags };
+}
+
+// ---- Data -------------------------------------------------------------------------
+const configPromise = fetch("activity-types.json").then(r => r.json());
+let itemsPromise;
+function loadItems() {
+  itemsPromise ??= Promise.all([
+    configPromise,
+    fetch("activities.xml").then(r => r.text()),
+  ]).then(([config, t]) => [...new DOMParser().parseFromString(t, "application/xml").querySelectorAll("activities > item")]
+      .map(el => ({ el, ...classify(config, field(el, "type"), field(el, "action")), year: field(el, "date").slice(0, 4) })));
+  return itemsPromise;
+}
+
+function field(item, name) {
+  const el = item.querySelector(name);
+  return el ? el.textContent.trim() : "";
+}
+
+function link(url) {
+  const a = document.createElement("a");
+  a.href = url; a.target = "_blank"; a.rel = "noopener"; a.textContent = url;
+  return a;
+}
+
+// ---- Rendering --------------------------------------------------------------------
+function renderItem({ el: item, tags }, out) {
+  const b = document.createElement("b");
+  b.textContent = field(item, "date").replace(/\s+/, "-");   // 2026 11 -> 2026-11
+  if (out.childNodes.length) out.append(document.createElement("br"), document.createElement("br"));
+  out.append(b);
+  for (const label of tags) {
+    const tag = document.createElement("span");
+    tag.className = "activityType";
+    tag.textContent = label;
+    out.append(" ", tag);
+  }
+  out.append(document.createElement("br"));
+
+  // Only the fields present in the XML are written, so no dangling ", ." when one is empty.
+  const docType = field(item, "docType"), titre = field(item, "titre"),
+        personnes = field(item, "personnes") || field(item, "personne");   // tolerate the singular tag
+  const endsSentence = s => /[.!?…]$/.test(s) || /\.\.\.$/.test(s);
+  // join with ", ", or a plain space after a part that already ends with . ? !
+  const joinParts = parts => parts.filter(Boolean).reduce((acc, p) => acc ? acc + (endsSentence(acc) ? " " : ", ") + p : p, "");
+  const context = joinParts([field(item, "nom"), field(item, "structure")]);
+
+  if (docType) out.append(docType + " : ");
+  if (titre) {
+    const i = document.createElement("i"); i.textContent = titre; out.append(i);
+    if (context) out.append(endsSentence(titre) ? " " : ", ");   // "Title?" + "Venue", not "Title?, Venue"
+    else if (!endsSentence(titre)) out.append(".");
+  }
+  if (context) out.append(context + (endsSentence(context) ? "" : "."));
+  if (personnes) out.append((titre || context ? " " : "") + personnes + (endsSentence(personnes) ? "" : "."));
+
+  for (const sel of ["lien", "presentation"]) {
+    const url = item.querySelector(sel)?.getAttribute("url")?.trim();
+    if (url) out.append(document.createElement("br"), link(url));
   }
 }
-  </script>
+
+// "n activities from 2014 to 2026", "n activities in 2025", or a no-match message
+function countLabel(shown) {
+  if (!shown.length) return "No activity matches these filters";
+  const years = shown.map(it => it.year).filter(Boolean).sort();
+  const noun = shown.length === 1 ? " activity" : " activities";
+  const first = years[0], last = years[years.length - 1];
+  if (!first) return shown.length + noun;
+  return shown.length + noun + (first === last ? " in " + first : " from " + first + " to " + last);
+}
+
+async function render() {
+  const items = await loadItems();
+  const year = document.getElementById("filterYear").value;
+  const group = document.getElementById("filterType").value;
+  const shown = items.filter(it => (!year || it.year === year) && (!group || it.group === group));
+
+  const out = document.createElement("p");
+  out.className = "specifyResults";
+  shown.forEach(it => renderItem(it, out));
+  document.getElementById("showData").replaceChildren(out);
+  document.getElementById("filterCount").textContent = countLabel(shown);
+}
+
+document.addEventListener("DOMContentLoaded", async () => {
+  const items = await loadItems();
+
+  const typeSelect = document.getElementById("filterType");
+  for (const g of (await configPromise).groups) {
+    const n = items.filter(it => it.group === g).length;
+    if (n) typeSelect.add(new Option(g + " (" + n + ")", g));
+  }
+
+  const yearSelect = document.getElementById("filterYear");
+  for (const y of [...new Set(items.map(it => it.year))].filter(Boolean).sort().reverse()) yearSelect.add(new Option(y, y));
+
+  for (const el of [typeSelect, yearSelect]) el.addEventListener("change", render);
+  render();
+});
+</script>
 </head>
-<body onload="displayResult('allActivities.xsl')">
+<body>
 
 <!--   <h1>Maxence Larrieu</h1> <hr /> -->
   
-  <div id="menu">
-    <a href="index.html">About</a>
-    <a class="active" href="activities.html">Activities</a>
-  </div>
+    <header id="site-header">
+      <h1 class="site-name"><strong>Maxence Larrieu</strong>
+        <span class="tagline">Research Data steward · Open science</span></h1>
+      <nav id="menu" aria-label="Main">
+        <a href="index.html" aria-current="page">About</a>
+        <a class="active" href="activities.html">Activities</a>
+      </nav>
+    </header>
+
 
    <div id="corps">
      <p class="presentation">
-      By default, all my activities are displayed below. You can select either <button class="button" onclick="displayResult('output.xsl')">outputs</button>, like a conference presentation, or <button class="button" onclick="displayResult('input.xsl')">inputs</button>, like a training. 
-      
-       <!-- By default, all my activites is displayed below. You can select either , like a conference presentation, or  like a training. -->
-       
-      </p>
+      Below are listed my past activities, such as research papers, talks, and trainings. Use the filters to navigate through them.
+     </p>
+
+     <form class="filters" aria-label="Filter activities" onsubmit="return false">
+       <label>Type
+         <select id="filterType"><option value="">All types</option></select>
+       </label>
+       <label>Year
+         <select id="filterYear"><option value="">All years</option></select>
+       </label>
+       <span id="filterCount" class="filter-count" aria-live="polite"></span>
+     </form>
 
       <div id="showData"> </div>
   </div>

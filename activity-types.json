@@ -1,0 +1,68 @@
+{
+  "about": [
+    "Rules linking the <type> value written in activities.xml to what visitors see on activities.html.",
+    "Each item gets: (1) one GROUP, used by the 'Type' filter, and (2) one or more TAGS, shown after the date.",
+    "How a rule is chosen: rules are tested from top to bottom and the FIRST matching rule wins. If none matches, 'fallback' is used.",
+    "Matching is case-insensitive and ignores spaces around the value.",
+    "  type        : the <type> is exactly one of these values",
+    "  typeStartsWith : the <type> begins with one of these values",
+    "  action      : the <action> is this value (input or output); omit it to match any action",
+    "In 'tags', the special value \"$type\" means: show the <type> as written in the XML, without the words listed in 'extraTags'.",
+    "extraTags: whenever the <type> contains one of these words, a separate tag is added after the others (for every rule)."
+  ],
+
+  "groups": ["Publications", "Talks", "Training", "Software", "Other"],
+
+  "rules": [
+    {
+      "match": { "type": ["MOOC"] },
+      "group": "Training",
+      "tags": ["training received", "MOOC"]
+    },
+    {
+      "match": { "type": ["conference participation"] },
+      "group": "Training",
+      "tags": ["conference attendee"]
+    },
+    {
+      "match": { "type": ["journal article", "conference article", "research report", "report", "blog post", "PhD dissertation"] },
+      "group": "Publications",
+      "tags": ["$type"]
+    },
+    {
+      "match": { "typeStartsWith": ["training"], "action": "input" },
+      "group": "Training",
+      "tags": ["training received"]
+    },
+    {
+      "match": { "typeStartsWith": ["training"] },
+      "group": "Training",
+      "tags": ["teaching"]
+    },
+    {
+      "match": { "typeStartsWith": ["conference contribution", "conference poster"] },
+      "group": "Talks",
+      "tags": ["conference"]
+    },
+    {
+      "match": { "typeStartsWith": ["conference", "seminar", "webinar", "working group seminar"] },
+      "group": "Talks",
+      "tags": ["$type"]
+    },
+    {
+      "match": { "type": ["software"] },
+      "group": "Software",
+      "tags": ["$type"]
+    }
+  ],
+
+  "fallback": {
+    "group": "Other",
+    "tags": ["$type"]
+  },
+
+  "extraTags": [
+    { "typeContains": ["slide", "slides"], "tag": "slide" },
+    { "typeContains": ["poster"], "tag": "poster" }
+  ]
+}
